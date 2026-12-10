@@ -169,7 +169,7 @@
 
 
   /* ---------- Video: YouTube's privacy-enhanced player, added to the page only when the visitor taps play ---------- */
-  var VIDEO_ID = 't0kRrsdjIwY', player = $('player'), poster = $('playBtn');
+  var VIDEO_ID = 'KLrUj3tnMe0', player = $('player'), poster = $('playBtn');
   function stopVideo(){
     var f = player.querySelector('iframe'); if(f) player.removeChild(f);
     poster.hidden = false; player.classList.remove('on');
